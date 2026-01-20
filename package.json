@@ -1,0 +1,29 @@
+{
+    "name": "qa-testing-techniques-portfolio",
+    "version": "1.0.0",
+    "description": "Portfolio de técnicas de teste black-box com exemplos práticos",
+    "main": "index.js",
+    "scripts": {
+        "test": "jest",
+        "test:watch": "jest --watch",
+        "test:coverage": "jest --coverage"
+    },
+    "keywords": [
+        "qa",
+        "testing",
+        "jest",
+        "typescript",
+        "equivalence-partitioning",
+        "boundary-value-analysis",
+        "portfolio",
+        "black-box-testing"
+    ],
+    "author": "Felipe Silva <felipedcl@icloud.com>",
+    "license": "MIT",
+    "devDependencies": {
+        "@types/jest": "^29.5.0",
+        "jest": "^29.0.0",
+        "ts-jest": "^29.0.0",
+        "typescript": "^5.0.0"
+    }
+}
